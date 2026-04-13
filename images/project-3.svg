@@ -1,0 +1,10 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="40" fill="#fef2f2" />
+  <rect x="140" y="150" width="380" height="520" rx="30" fill="#fecaca" />
+  <rect x="680" y="180" width="360" height="360" rx="30" fill="#f43f5e" />
+  <rect x="720" y="240" width="280" height="28" rx="14" fill="#ffffff" />
+  <rect x="720" y="300" width="220" height="28" rx="14" fill="#fee2e2" />
+  <rect x="720" y="360" width="180" height="28" rx="14" fill="#fee2e2" />
+  <circle cx="450" cy="560" r="100" fill="#6366f1" />
+  <text x="180" y="90" font-family="Segoe UI, sans-serif" font-size="55" fill="#9f1239">E-commerce Demo</text>
+</svg>

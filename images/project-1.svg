@@ -1,0 +1,10 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" rx="40" fill="#f8fafc" />
+  <rect x="120" y="120" width="960" height="560" rx="30" fill="#e0e7ff" />
+  <rect x="180" y="180" width="840" height="120" rx="20" fill="#6366f1" />
+  <rect x="180" y="340" width="560" height="28" rx="14" fill="#c7d2fe" />
+  <rect x="180" y="400" width="720" height="28" rx="14" fill="#dbeafe" />
+  <circle cx="760" cy="560" r="80" fill="#ec4899" opacity="0.9" />
+  <rect x="250" y="500" width="260" height="160" rx="30" fill="#ffffff" stroke="#c7d2fe" stroke-width="4" />
+  <text x="180" y="100" font-family="Segoe UI, sans-serif" font-size="55" fill="#1f2937">Project Preview</text>
+</svg>

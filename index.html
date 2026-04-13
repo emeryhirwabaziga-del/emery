@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emery - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <h1 class="logo">Emery</h1>
+                <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">
+                    <span class="sun">☀️</span>
+                    <span class="moon">🌙</span>
+                </button>
+                <nav class="nav-menu">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <h2 class="hero-title">Welcome to My Portfolio</h2>
+                <p class="hero-subtitle">I'm Emery, a passionate developer and creator</p>
+                <p class="hero-description">Crafting beautiful, dynamic, and responsive web experiences</p>
+                <a href="#projects" class="cta-button">View My Work</a>
+            </div>
+            <div class="hero-image">
+                <img src="images/hero.svg" alt="Emery working on a portfolio" />
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <figure>
+                        <img src="assets/emery.webp" alt="Photo of Emery" />
+                        <figcaption>Photo of Emery</figcaption>
+                    </figure>
+                </div>
+                <div>
+                    <div class="about-text">
+                        <p>Hi! I'm Emery, a web developer passionate about creating engaging and dynamic digital
+                            experiences. With a focus on modern web technologies, I love bringing ideas to life through
+                            code.</p>
+                        <p>I believe in continuous learning and staying updated with the latest trends in web
+                            development.
+                            My goal is to create websites that not only look beautiful but also provide excellent user
+                            experiences.</p>
+                    </div>
+                    <div class="skills">
+                        <h3>Skills & Technologies</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Responsive Design</span>
+                            <span class="skill-tag">Web Performance</span>
+                            <span class="skill-tag">UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img class="project-image" src="images/project-1.svg" alt="Project One preview" />
+                    <div class="project-header">
+                        <h3>Project One</h3>
+                    </div>
+                    <p class="project-description">A modern web application built with clean code and best practices.
+                        Features responsive design and smooth interactions.</p>
+                    <div class="project-tech">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+
+                <div class="project-card">
+                    <img class="project-image" src="images/project-2.svg" alt="Project Two preview" />
+                    <div class="project-header">
+                        <h3>Project Two</h3>
+                    </div>
+                    <p class="project-description">An interactive dashboard with dynamic data visualization and
+                        real-time updates. Optimized for all devices.</p>
+                    <div class="project-tech">
+                        <span>JavaScript</span>
+                        <span>CSS Grid</span>
+                        <span>API</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+
+                <div class="project-card">
+                    <img class="project-image" src="images/project-3.svg" alt="Project Three preview" />
+                    <div class="project-header">
+                        <h3>Project Three</h3>
+                    </div>
+                    <p class="project-description">A full-featured e-commerce platform with shopping cart, product
+                        filtering, and checkout functionality.</p>
+                    <div class="project-tech">
+                        <span>JavaScript</span>
+                        <span>Responsive</span>
+                        <span>Performance</span>
+                    </div>
+                    <a href="#" class="project-link">View Project →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-intro">Have a project in mind? Let's work together! Fill out the form below and I'll get
+                back to you soon.</p>
+
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+                <div id="formMessage" class="form-message"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Emery. All rights reserved.</p>
+            <p>Created with ❤️ and passion for web development</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

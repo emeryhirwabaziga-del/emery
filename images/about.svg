@@ -1,0 +1,17 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="40" fill="#eff6ff" />
+  <circle cx="450" cy="240" r="140" fill="url(#grad2)" opacity="0.9" />
+  <rect x="280" y="430" width="340" height="80" rx="40" fill="#c7d2fe" />
+  <rect x="360" y="530" width="200" height="18" rx="9" fill="#e0e7ff" />
+  <path d="M760 180C740 340 860 360 880 260C900 160 820 120 760 180Z" fill="#6366f1" opacity="0.7" />
+  <rect x="720" y="420" width="320" height="40" rx="20" fill="#c7d2fe" />
+  <rect x="720" y="490" width="260" height="18" rx="9" fill="#e0e7ff" />
+  <rect x="720" y="530" width="160" height="18" rx="9" fill="#e0e7ff" />
+  <text x="120" y="120" font-family="Segoe UI, sans-serif" font-size="52" fill="#1f2937">About the creator</text>
+</svg>
